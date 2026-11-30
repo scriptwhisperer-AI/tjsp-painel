@@ -1,0 +1,1864 @@
+{
+  "sessions": [
+    {
+      "date": "2026-11-02",
+      "disc": "dpc",
+      "q": 50,
+      "c": 36,
+      "minutes": 180,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-19",
+      "disc": "dpp",
+      "q": 20,
+      "c": 16,
+      "minutes": 60,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-13",
+      "disc": "dpc",
+      "q": 40,
+      "c": 38,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-17",
+      "disc": "dpp",
+      "q": 66,
+      "c": 64,
+      "minutes": 135,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-23",
+      "disc": "dpc",
+      "q": 12,
+      "c": 10,
+      "minutes": 45,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-24",
+      "disc": "port",
+      "q": 3,
+      "c": 3,
+      "minutes": 75,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-23",
+      "disc": "info",
+      "q": 11,
+      "c": 9,
+      "minutes": 45,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-22",
+      "disc": "port",
+      "q": 52,
+      "c": 39,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-23",
+      "disc": "port",
+      "q": 31,
+      "c": 27,
+      "minutes": 105,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-06",
+      "disc": "port",
+      "q": 21,
+      "c": 18,
+      "minutes": 127.2,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-19",
+      "disc": "info",
+      "q": 20,
+      "c": 20,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-13",
+      "disc": "adm",
+      "q": 10,
+      "c": 9,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-08",
+      "disc": "pen",
+      "q": 10,
+      "c": 6,
+      "minutes": 49.8,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-19",
+      "disc": "port",
+      "q": 30,
+      "c": 24,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-05",
+      "disc": "dpc",
+      "q": 39,
+      "c": 36,
+      "minutes": 214.8,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-14",
+      "disc": "dpp",
+      "q": 51,
+      "c": 46,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-23",
+      "disc": "rl",
+      "q": 11,
+      "c": 10,
+      "minutes": 109.8,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-17",
+      "disc": "adm",
+      "q": 15,
+      "c": 15,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-19",
+      "disc": "ger",
+      "q": 6,
+      "c": 1,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-29",
+      "disc": "port",
+      "q": 20,
+      "c": 17,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-29",
+      "disc": "const",
+      "q": 57,
+      "c": 47,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-11",
+      "disc": "info",
+      "q": 18,
+      "c": 13,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-28",
+      "disc": "port",
+      "q": 31,
+      "c": 22,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-20",
+      "disc": "dpc",
+      "q": 27,
+      "c": 24,
+      "minutes": 180,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-20",
+      "disc": "adm",
+      "q": 10,
+      "c": 10,
+      "minutes": 60,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-25",
+      "disc": "port",
+      "q": 10,
+      "c": 10,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-13",
+      "disc": "mat",
+      "q": 10,
+      "c": 10,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-04",
+      "disc": "pen",
+      "q": 40,
+      "c": 40,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-27",
+      "disc": "dpp",
+      "q": 98,
+      "c": 81,
+      "minutes": 240,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-27",
+      "disc": "pen",
+      "q": 30,
+      "c": 16,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-18",
+      "disc": "leg",
+      "q": 15,
+      "c": 15,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-24",
+      "disc": "leg",
+      "q": 24,
+      "c": 21,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-10",
+      "disc": "const",
+      "q": 20,
+      "c": 18,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-11",
+      "disc": "dpp",
+      "q": 8,
+      "c": 6,
+      "minutes": 15,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-09",
+      "disc": "dpc",
+      "q": 34,
+      "c": 31,
+      "minutes": 96,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-28",
+      "disc": "pen",
+      "q": 20,
+      "c": 18,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-22",
+      "disc": "const",
+      "q": 40,
+      "c": 32,
+      "minutes": 150,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-21",
+      "disc": "leg",
+      "q": 7,
+      "c": 7,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-03",
+      "disc": "port",
+      "q": 10,
+      "c": 9,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-26",
+      "disc": "const",
+      "q": 30,
+      "c": 24,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-24",
+      "disc": "rl",
+      "q": 20,
+      "c": 18,
+      "minutes": 180,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-21",
+      "disc": "dpc",
+      "q": 30,
+      "c": 29,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-16",
+      "disc": "port",
+      "q": 21,
+      "c": 15,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-24",
+      "disc": "info",
+      "q": 41,
+      "c": 33,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-25",
+      "disc": "port",
+      "q": 10,
+      "c": 8,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-30",
+      "disc": "dpp",
+      "q": 20,
+      "c": 16,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-09",
+      "disc": "rl",
+      "q": 12,
+      "c": 10,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-10",
+      "disc": "adm",
+      "q": 4,
+      "c": 1,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-14",
+      "disc": "red",
+      "q": 0,
+      "c": 0,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-06",
+      "disc": "info",
+      "q": 5,
+      "c": 5,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-07",
+      "disc": "dpp",
+      "q": 8,
+      "c": 8,
+      "minutes": 40.2,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-04",
+      "disc": "port",
+      "q": 28,
+      "c": 24,
+      "minutes": 105,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-14",
+      "disc": "leg",
+      "q": 15,
+      "c": 14,
+      "minutes": 45,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-16",
+      "disc": "dpc",
+      "q": 40,
+      "c": 39,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-19",
+      "disc": "dpc",
+      "q": 15,
+      "c": 14,
+      "minutes": 75,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-21",
+      "disc": "port",
+      "q": 30,
+      "c": 24,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-01",
+      "disc": "atu",
+      "q": 10,
+      "c": 8,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-18",
+      "disc": "port",
+      "q": 35,
+      "c": 32,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-23",
+      "disc": "dpc",
+      "q": 20,
+      "c": 20,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-25",
+      "disc": "dpc",
+      "q": 10,
+      "c": 8,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-15",
+      "disc": "ger",
+      "q": 40,
+      "c": 36,
+      "minutes": 180,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-03",
+      "disc": "dpp",
+      "q": 31,
+      "c": 27,
+      "minutes": 150,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-22",
+      "disc": "port",
+      "q": 6,
+      "c": 6,
+      "minutes": 45,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-14",
+      "disc": "const",
+      "q": 20,
+      "c": 18,
+      "minutes": 150,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-17",
+      "disc": "const",
+      "q": 73,
+      "c": 68,
+      "minutes": 135,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-31",
+      "disc": "port",
+      "q": 67,
+      "c": 56,
+      "minutes": 150,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-08",
+      "disc": "ger",
+      "q": 50,
+      "c": 40,
+      "minutes": 180,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-13",
+      "disc": "port",
+      "q": 14,
+      "c": 14,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-06",
+      "disc": "dpp",
+      "q": 13,
+      "c": 13,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-11",
+      "disc": "port",
+      "q": 16,
+      "c": 13,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-23",
+      "disc": "const",
+      "q": 85,
+      "c": 62,
+      "minutes": 150,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-10",
+      "disc": "pen",
+      "q": 17,
+      "c": 11,
+      "minutes": 24,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-24",
+      "disc": "const",
+      "q": 40,
+      "c": 38,
+      "minutes": 105,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-24",
+      "disc": "dpp",
+      "q": 7,
+      "c": 7,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-13",
+      "disc": "rl",
+      "q": 10,
+      "c": 9,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-21",
+      "disc": "const",
+      "q": 11,
+      "c": 10,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-26",
+      "disc": "dpp",
+      "q": 10,
+      "c": 6,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-23",
+      "disc": "dpc",
+      "q": 44,
+      "c": 39,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-25",
+      "disc": "pen",
+      "q": 28,
+      "c": 21,
+      "minutes": 60,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-24",
+      "disc": "dpc",
+      "q": 11,
+      "c": 8,
+      "minutes": 45,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-22",
+      "disc": "ger",
+      "q": 0,
+      "c": 0,
+      "minutes": 90,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-21",
+      "disc": "pen",
+      "q": 40,
+      "c": 36,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-12",
+      "disc": "dpp",
+      "q": 11,
+      "c": 10,
+      "minutes": 105,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-20",
+      "disc": "mat",
+      "q": 5,
+      "c": 3,
+      "minutes": 45,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-24",
+      "disc": "port",
+      "q": 20,
+      "c": 11,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-31",
+      "disc": "info",
+      "q": 29,
+      "c": 23,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-25",
+      "disc": "atu",
+      "q": 30,
+      "c": 26,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-12",
+      "disc": "dpc",
+      "q": 20,
+      "c": 20,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-10",
+      "disc": "dpp",
+      "q": 15,
+      "c": 14,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-01",
+      "disc": "ger",
+      "q": 40,
+      "c": 29,
+      "minutes": 180,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-07",
+      "disc": "rl",
+      "q": 12,
+      "c": 10,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-23",
+      "disc": "port",
+      "q": 10,
+      "c": 10,
+      "minutes": 19.8,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-16",
+      "disc": "pen",
+      "q": 24,
+      "c": 20,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-11",
+      "disc": "leg",
+      "q": 20,
+      "c": 19,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-26",
+      "disc": "pen",
+      "q": 9,
+      "c": 8,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-25",
+      "disc": "ger",
+      "q": 57,
+      "c": 44,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-20",
+      "disc": "port",
+      "q": 57,
+      "c": 40,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-30",
+      "disc": "dpc",
+      "q": 40,
+      "c": 28,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-09",
+      "disc": "port",
+      "q": 7,
+      "c": 6,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-24",
+      "disc": "dpc",
+      "q": 20,
+      "c": 11,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-24",
+      "disc": "pen",
+      "q": 20,
+      "c": 17,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-23",
+      "disc": "leg",
+      "q": 5,
+      "c": 4,
+      "minutes": 19.8,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-28",
+      "disc": "rl",
+      "q": 16,
+      "c": 11,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-26",
+      "disc": "mat",
+      "q": 9,
+      "c": 8,
+      "minutes": 45,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-09",
+      "disc": "dpp",
+      "q": 16,
+      "c": 7,
+      "minutes": 45,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-02",
+      "disc": "port",
+      "q": 17,
+      "c": 12,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-21",
+      "disc": "rl",
+      "q": 8,
+      "c": 6,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-20",
+      "disc": "port",
+      "q": 10,
+      "c": 9,
+      "minutes": 90,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-15",
+      "disc": "pen",
+      "q": 21,
+      "c": 20,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-19",
+      "disc": "dpc",
+      "q": 10,
+      "c": 7,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-25",
+      "disc": "rl",
+      "q": 18,
+      "c": 15,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-27",
+      "disc": "adm",
+      "q": 41,
+      "c": 33,
+      "minutes": 135,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-27",
+      "disc": "ger",
+      "q": 8,
+      "c": 6,
+      "minutes": 15,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-28",
+      "disc": "const",
+      "q": 20,
+      "c": 18,
+      "minutes": 60,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-30",
+      "disc": "dpc",
+      "q": 15,
+      "c": 12,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-28",
+      "disc": "leg",
+      "q": 10,
+      "c": 10,
+      "minutes": 30,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-27",
+      "disc": "mat",
+      "q": 7,
+      "c": 7,
+      "minutes": 30,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-28",
+      "disc": "pen",
+      "q": 15,
+      "c": 12,
+      "minutes": 45,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-30",
+      "disc": "por",
+      "q": 17,
+      "c": 9,
+      "minutes": 105,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-28",
+      "disc": "red",
+      "q": 0,
+      "c": 0,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-29",
+      "disc": "rev",
+      "q": 27,
+      "c": 24,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-29",
+      "disc": "sim",
+      "q": 70,
+      "c": 61,
+      "minutes": 210,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    }
+  ],
+  "modules": [
+    {
+      "id": "port-01",
+      "disc": "port",
+      "title": "Morfologia (classes de palavras)",
+      "edital": "Item 8",
+      "status": "Em estudo",
+      "next": "2026-11-21"
+    },
+    {
+      "id": "port-02",
+      "disc": "port",
+      "title": "Sintaxe",
+      "edital": "Apoio transversal, sem item autônomo identificado",
+      "status": "Em estudo",
+      "next": "2026-11-26"
+    },
+    {
+      "id": "port-03",
+      "disc": "port",
+      "title": "Regência verbal e nominal",
+      "edital": "Item 10",
+      "status": "Consolidando",
+      "next": "2026-11-20"
+    },
+    {
+      "id": "port-04",
+      "disc": "port",
+      "title": "Regência e pronomes",
+      "edital": "Item 10; confronto com item 11",
+      "status": "Consolidando",
+      "next": "2026-11-20"
+    },
+    {
+      "id": "port-05",
+      "disc": "port",
+      "title": "Emprego e colocação dos pronomes",
+      "edital": "Item 11",
+      "status": "Em estudo",
+      "next": "2026-11-24"
+    },
+    {
+      "id": "port-06",
+      "disc": "port",
+      "title": "Crase",
+      "edital": "Item 12",
+      "status": "Em estudo",
+      "next": null
+    },
+    {
+      "id": "port-07",
+      "disc": "port",
+      "title": "Concordância nominal e verbal",
+      "edital": "Item 9",
+      "status": "Consolidando",
+      "next": "2026-12-13"
+    },
+    {
+      "id": "port-08",
+      "disc": "port",
+      "title": "Período composto (relações entre ideias, coesão)",
+      "edital": "Item 4",
+      "status": "Em estudo",
+      "next": "2026-12-18"
+    },
+    {
+      "id": "port-09",
+      "disc": "port",
+      "title": "Pontuação",
+      "edital": "Item 13",
+      "status": "Dominado",
+      "next": null
+    },
+    {
+      "id": "port-10",
+      "disc": "port",
+      "title": "Compreensão e interpretação de texto",
+      "edital": "Itens 1, 2, 3, 5, 6, 7",
+      "status": "Em estudo",
+      "next": null
+    },
+    {
+      "id": "pen-01",
+      "disc": "pen",
+      "title": "Conceitos estruturais do Direito Penal",
+      "edital": "Apoio; sem faixa autônoma no Anexo VIII",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "pen-02",
+      "disc": "pen",
+      "title": "Crimes contra a Fé Pública",
+      "edital": "CP 293 a 305, 307, 308, 311-A",
+      "status": "Dominado",
+      "next": "2026-11-23"
+    },
+    {
+      "id": "pen-03",
+      "disc": "pen",
+      "title": "Crimes de funcionário público contra a Administração",
+      "edital": "CP 312 a 317, 319 a 327",
+      "status": "Consolidando",
+      "next": "2026-11-22"
+    },
+    {
+      "id": "pen-04",
+      "disc": "pen",
+      "title": "Crimes de particular contra a Administração",
+      "edital": "CP 328 a 333, 336, 337",
+      "status": "Em estudo",
+      "next": "2026-11-21"
+    },
+    {
+      "id": "pen-05",
+      "disc": "pen",
+      "title": "Crimes contra a Administração da Justiça",
+      "edital": "CP 339 a 347, 357, 359",
+      "status": "Em estudo",
+      "next": "2026-11-21"
+    },
+    {
+      "id": "dpp-02",
+      "disc": "dpp",
+      "title": "Do Juiz e do Ministério Público",
+      "edital": "CPP 251 a 258, 274",
+      "status": "Consolidando",
+      "next": "2026-11-29"
+    },
+    {
+      "id": "dpp-03",
+      "disc": "dpp",
+      "title": "Do Acusado e seu Defensor",
+      "edital": "CPP 261 a 267",
+      "status": "Em estudo",
+      "next": "2026-11-29"
+    },
+    {
+      "id": "dpp-04",
+      "disc": "dpp",
+      "title": "Citação e intimação",
+      "edital": "CPP 351 a 372",
+      "status": "Consolidando",
+      "next": "2026-11-29"
+    },
+    {
+      "id": "dpp-05",
+      "disc": "dpp",
+      "title": "Da Instrução Criminal (procedimento comum)",
+      "edital": "CPP 394 a 405",
+      "status": "Consolidando",
+      "next": "2026-12-02"
+    },
+    {
+      "id": "dpp-06",
+      "disc": "dpp",
+      "title": "Tribunal do Júri",
+      "edital": "CPP 406 a 497",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpp-07",
+      "disc": "dpp",
+      "title": "Processo sumário",
+      "edital": "CPP 531 a 538",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpp-08",
+      "disc": "dpp",
+      "title": "Restauração de autos",
+      "edital": "CPP 541 a 548",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpp-09",
+      "disc": "dpp",
+      "title": "Recursos",
+      "edital": "CPP 574 a 646",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpp-10",
+      "disc": "dpp",
+      "title": "Habeas corpus",
+      "edital": "CPP 647 a 667",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpp-11",
+      "disc": "dpp",
+      "title": "JECRIM (Lei 9.099/95)",
+      "edital": "Lei 9.099, arts. 60 a 83, 88, 89",
+      "status": "Em estudo",
+      "next": "2026-11-20"
+    },
+    {
+      "id": "dpc-01",
+      "disc": "dpc",
+      "title": "Impedimento e suspeição",
+      "edital": "CPC 144 a 148",
+      "status": "Consolidando",
+      "next": "2026-11-27"
+    },
+    {
+      "id": "dpc-02",
+      "disc": "dpc",
+      "title": "Auxiliares da Justiça",
+      "edital": "CPC 149 a 155",
+      "status": "Em estudo",
+      "next": "2026-12-01"
+    },
+    {
+      "id": "dpc-03",
+      "disc": "dpc",
+      "title": "Atos processuais e prazos",
+      "edital": "CPC 188 a 235",
+      "status": "Em estudo",
+      "next": null
+    },
+    {
+      "id": "dpc-04",
+      "disc": "dpc",
+      "title": "Comunicação dos atos processuais",
+      "edital": "CPC 236 a 275",
+      "status": "Em estudo",
+      "next": null
+    },
+    {
+      "id": "dpc-05",
+      "disc": "dpc",
+      "title": "Tutela provisória",
+      "edital": "CPC 294 a 311",
+      "status": "Consolidando",
+      "next": "2026-11-28"
+    },
+    {
+      "id": "dpc-06",
+      "disc": "dpc",
+      "title": "Petição inicial",
+      "edital": "CPC 318 a 331",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpc-07",
+      "disc": "dpc",
+      "title": "Improcedência liminar do pedido",
+      "edital": "CPC 332 e 333",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpc-08",
+      "disc": "dpc",
+      "title": "Audiência de conciliação",
+      "edital": "CPC 334",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpc-09",
+      "disc": "dpc",
+      "title": "Contestação",
+      "edital": "CPC 335 a 342",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpc-10",
+      "disc": "dpc",
+      "title": "Reconvenção",
+      "edital": "CPC 343",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpc-11",
+      "disc": "dpc",
+      "title": "Revelia",
+      "edital": "CPC 344 a 346",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpc-12",
+      "disc": "dpc",
+      "title": "Providências preliminares e saneamento",
+      "edital": "CPC 347 a 357",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpc-13",
+      "disc": "dpc",
+      "title": "Audiência de instrução e julgamento",
+      "edital": "CPC 358 a 368",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpc-14",
+      "disc": "dpc",
+      "title": "Provas",
+      "edital": "CPC 369 a 484",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpc-15",
+      "disc": "dpc",
+      "title": "Sentença e coisa julgada",
+      "edital": "CPC 485 a 508",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpc-16",
+      "disc": "dpc",
+      "title": "Liquidação e cumprimento de sentença",
+      "edital": "CPC 509 a 538",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpc-17",
+      "disc": "dpc",
+      "title": "Recursos",
+      "edital": "CPC 994 a 1.026",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "dpc-18",
+      "disc": "dpc",
+      "title": "Juizados Cíveis (Lei 9.099/95)",
+      "edital": "Lei 9.099, arts. 3º a 19",
+      "status": "Consolidando",
+      "next": "2026-11-28"
+    },
+    {
+      "id": "dpc-19",
+      "disc": "dpc",
+      "title": "Juizados da Fazenda (Lei 12.153/09)",
+      "edital": "Lei 12.153/2009",
+      "status": "Consolidando",
+      "next": "2026-12-01"
+    },
+    {
+      "id": "const-01",
+      "disc": "const",
+      "title": "Direitos e deveres individuais e coletivos (art. 5º)",
+      "edital": "CF art. 5º",
+      "status": "Em estudo",
+      "next": "2026-12-02"
+    },
+    {
+      "id": "const-02",
+      "disc": "const",
+      "title": "Direitos sociais (arts. 6º a 11)",
+      "edital": "CF arts. 6º a 11",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "const-03",
+      "disc": "const",
+      "title": "Nacionalidade (arts. 12 e 13)",
+      "edital": "CF arts. 12 e 13",
+      "status": "Consolidando",
+      "next": "2026-11-21"
+    },
+    {
+      "id": "const-04",
+      "disc": "const",
+      "title": "Administração Pública e servidores (arts. 37 a 41)",
+      "edital": "CF arts. 37 a 41",
+      "status": "Em estudo",
+      "next": "2026-11-21"
+    },
+    {
+      "id": "const-05",
+      "disc": "const",
+      "title": "Poder Judiciário (art. 92)",
+      "edital": "CF art. 92",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "adm-01",
+      "disc": "adm",
+      "title": "Lei 10.261/68 · Bloco 1: provimento a vacância",
+      "edital": "Lei 10.261 arts. 1º a 86; 171 a 175",
+      "status": "Em estudo",
+      "next": null
+    },
+    {
+      "id": "adm-02",
+      "disc": "adm",
+      "title": "Lei 10.261/68 · Bloco 2: deveres, proibições e responsabilidades",
+      "edital": "Lei 10.261 arts. 239 a 263",
+      "status": "Em estudo",
+      "next": "2026-11-18"
+    },
+    {
+      "id": "adm-03",
+      "disc": "adm",
+      "title": "Lei 10.261/68 · Bloco 3: penalidades e processo administrativo",
+      "edital": "Lei 10.261 arts. 264 a 311",
+      "status": "Estudo parcial documentado",
+      "next": null
+    },
+    {
+      "id": "adm-04",
+      "disc": "adm",
+      "title": "Lei 10.261/68 · Bloco 4: arts. 312 a 323",
+      "edital": "Lei 10.261 arts. 312 a 323",
+      "status": "Estudo parcial documentado",
+      "next": null
+    },
+    {
+      "id": "adm-05",
+      "disc": "adm",
+      "title": "Improbidade Administrativa (Lei 8.429/92)",
+      "edital": "Lei 8.429/92",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "leg-01",
+      "disc": "leg",
+      "title": "Resolução 850/2021 (teletrabalho)",
+      "edital": "Resolução 850/2021",
+      "status": "Consolidando",
+      "next": "2026-11-21"
+    },
+    {
+      "id": "leg-02",
+      "disc": "leg",
+      "title": "Resolução 963/2025 (eproc)",
+      "edital": "Resolução 963/2025",
+      "status": "Em estudo",
+      "next": null
+    },
+    {
+      "id": "leg-03",
+      "disc": "leg",
+      "title": "LC 1.111/2010 (cargos e carreiras)",
+      "edital": "LC 1.111/2010",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "leg-04",
+      "disc": "leg",
+      "title": "Regimento Interno do TJSP",
+      "edital": "Regimento Interno",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "leg-05",
+      "disc": "leg",
+      "title": "Normas da Corregedoria · Cap. II (função correcional)",
+      "edital": "NSCGJ Tomo I, Cap. II, seção I, subseções I–II",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "leg-06",
+      "disc": "leg",
+      "title": "Normas da Corregedoria · Cap. III (ofícios de justiça)",
+      "edital": "NSCGJ Tomo I, Cap. III, seções I, II, V–VII, VIII (subseções I–III), IX–XIX",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "leg-07",
+      "disc": "leg",
+      "title": "Normas da Corregedoria · Cap. XI (processo eletrônico)",
+      "edital": "NSCGJ Tomo I, Cap. XI, seções I–VII",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "atu-01",
+      "disc": "atu",
+      "title": "Atualidades · Janeiro de 2026",
+      "edital": "Atualidades 2026",
+      "status": "Em estudo",
+      "next": "2026-11-22"
+    },
+    {
+      "id": "atu-02",
+      "disc": "atu",
+      "title": "Atualidades · Fevereiro de 2026",
+      "edital": "Atualidades 2026",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "atu-03",
+      "disc": "atu",
+      "title": "Atualidades · Março de 2026",
+      "edital": "Atualidades 2026",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "atu-04",
+      "disc": "atu",
+      "title": "Atualidades · Abril de 2026",
+      "edital": "Atualidades 2026",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "atu-05",
+      "disc": "atu",
+      "title": "Atualidades · Maio de 2026",
+      "edital": "Atualidades 2026",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "atu-06",
+      "disc": "atu",
+      "title": "Atualidades · Junho de 2026",
+      "edital": "Atualidades 2026",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "atu-07",
+      "disc": "atu",
+      "title": "Atualidades · Julho de 2026",
+      "edital": "Atualidades 2026",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "atu-08",
+      "disc": "atu",
+      "title": "Atualidades · Agosto de 2026",
+      "edital": "Atualidades 2026",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "atu-09",
+      "disc": "atu",
+      "title": "Atualidades · Setembro de 2026",
+      "edital": "Atualidades 2026",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "atu-10",
+      "disc": "atu",
+      "title": "Estatuto da Pessoa com Deficiência",
+      "edital": "Lei 13.146 arts. 1º a 13; 34 a 38",
+      "status": "Em estudo",
+      "next": "2026-11-22"
+    },
+    {
+      "id": "mat-01",
+      "disc": "mat",
+      "title": "Operações, frações, MMC e MDC",
+      "edital": "Itens 1–2",
+      "status": "Em estudo",
+      "next": "2026-11-14"
+    },
+    {
+      "id": "mat-02",
+      "disc": "mat",
+      "title": "Razão, proporção e regra de três",
+      "edital": "Itens 3 e 5",
+      "status": "Não iniciado → estudo registrado",
+      "next": null
+    },
+    {
+      "id": "mat-03",
+      "disc": "mat",
+      "title": "Porcentagem e juros simples",
+      "edital": "Itens 4 e 7",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "mat-04",
+      "disc": "mat",
+      "title": "Médias",
+      "edital": "Item 6",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "mat-05",
+      "disc": "mat",
+      "title": "Equações e sistemas",
+      "edital": "Itens 8–9",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "mat-06",
+      "disc": "mat",
+      "title": "Geometria e Pitágoras",
+      "edital": "Item 12",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "mat-07",
+      "disc": "mat",
+      "title": "Medidas, tabelas e gráficos",
+      "edital": "Itens 10–11",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "mat-08",
+      "disc": "mat",
+      "title": "Situações-problema",
+      "edital": "Item 13",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "info-01",
+      "disc": "info",
+      "title": "Windows",
+      "edital": "Windows 10+",
+      "status": "Consolidando",
+      "next": "2026-12-04"
+    },
+    {
+      "id": "info-02",
+      "disc": "info",
+      "title": "Word",
+      "edital": "Word",
+      "status": "Em estudo",
+      "next": "2026-11-26"
+    },
+    {
+      "id": "info-03",
+      "disc": "info",
+      "title": "Correio eletrônico",
+      "edital": "Correio eletrônico",
+      "status": "Em estudo",
+      "next": null
+    },
+    {
+      "id": "info-04",
+      "disc": "info",
+      "title": "OneDrive",
+      "edital": "OneDrive",
+      "status": "Em estudo",
+      "next": null
+    },
+    {
+      "id": "info-05",
+      "disc": "info",
+      "title": "Internet",
+      "edital": "Internet",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "info-06",
+      "disc": "info",
+      "title": "Teams",
+      "edital": "Teams",
+      "status": "Em estudo",
+      "next": null
+    },
+    {
+      "id": "info-07",
+      "disc": "info",
+      "title": "Excel",
+      "edital": "Excel",
+      "status": "Em estudo",
+      "next": null
+    },
+    {
+      "id": "rl-01",
+      "disc": "rl",
+      "title": "Proposições e conectivos",
+      "edital": "Estruturas lógicas: proposições e conectivos",
+      "status": "Consolidando",
+      "next": null
+    },
+    {
+      "id": "rl-02",
+      "disc": "rl",
+      "title": "Tabela-verdade",
+      "edital": "Estruturas lógicas: tabela-verdade",
+      "status": "Consolidando",
+      "next": null
+    },
+    {
+      "id": "rl-03",
+      "disc": "rl",
+      "title": "Equivalências",
+      "edital": "Estruturas lógicas: equivalências",
+      "status": "Não iniciado → estudo registrado",
+      "next": null
+    },
+    {
+      "id": "rl-04",
+      "disc": "rl",
+      "title": "Negações",
+      "edital": "Estruturas lógicas: negação",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "rl-05",
+      "disc": "rl",
+      "title": "Cadeias de argumentação",
+      "edital": "Lógicas de argumentação",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "rl-06",
+      "disc": "rl",
+      "title": "Conjuntos e diagramas",
+      "edital": "Diagramas lógicos",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "rl-07",
+      "disc": "rl",
+      "title": "Sequências numéricas e figurais",
+      "edital": "Sequências numéricas e figurais",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "rl-08",
+      "disc": "rl",
+      "title": "Raciocínio analítico (associações, verdades e mentiras)",
+      "edital": "Relações arbitrárias, dedução e avaliação de condições",
+      "status": "Não iniciado",
+      "next": null
+    },
+    {
+      "id": "red-01",
+      "disc": "red",
+      "title": "Redação discursiva",
+      "edital": "Trilha complementar; critérios da prova em fonte própria",
+      "status": "Em estudo",
+      "next": "2026-11-24"
+    }
+  ]
+}

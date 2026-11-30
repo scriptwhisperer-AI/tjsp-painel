@@ -1,0 +1,117 @@
+{
+  "dias": {
+    "0": [
+      {
+        "disc": "ger",
+        "minutos": 210,
+        "foco": "Simulado, correção e erros"
+      },
+      {
+        "disc": "ger",
+        "minutos": 30,
+        "foco": "Planejamento"
+      }
+    ],
+    "1": [
+      {
+        "disc": "dpc",
+        "minutos": 75
+      },
+      {
+        "disc": "port",
+        "minutos": 75
+      },
+      {
+        "disc": "rl",
+        "minutos": 60
+      }
+    ],
+    "2": [
+      {
+        "disc": "dpp",
+        "minutos": 75
+      },
+      {
+        "disc": "const",
+        "minutos": 60
+      },
+      {
+        "disc": "adm",
+        "minutos": 75
+      }
+    ],
+    "3": [
+      {
+        "disc": "leg",
+        "minutos": 60
+      },
+      {
+        "disc": "port",
+        "minutos": 75
+      },
+      {
+        "disc": "inf",
+        "minutos": 75
+      }
+    ],
+    "4": [
+      {
+        "disc": "dpc",
+        "minutos": 75
+      },
+      {
+        "disc": "dpp",
+        "minutos": 60
+      },
+      {
+        "disc": "mat",
+        "minutos": 75
+      }
+    ],
+    "5": [
+      {
+        "disc": "adm",
+        "minutos": 60
+      },
+      {
+        "disc": "mat",
+        "minutos": 30
+      },
+      {
+        "disc": "rl",
+        "minutos": 30
+      },
+      {
+        "disc": "atu",
+        "minutos": 30,
+        "foco": "Atualidades/PCD"
+      },
+      {
+        "disc": "ger",
+        "minutos": 60,
+        "foco": "Reserva"
+      }
+    ],
+    "6": [
+      {
+        "disc": "red",
+        "minutos": 90
+      },
+      {
+        "disc": "const",
+        "minutos": 45
+      },
+      {
+        "disc": "leg",
+        "minutos": 30
+      },
+      {
+        "disc": "dp",
+        "minutos": 45
+      }
+    ]
+  },
+  "fuso": "America/Sao_Paulo",
+  "horas_semanais": 25,
+  "versao": "2026-11-23"
+}

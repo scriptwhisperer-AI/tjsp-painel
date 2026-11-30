@@ -1,0 +1,302 @@
+{
+  "indicadores": {
+    "sem_consulta": {
+      "acertos": 96,
+      "total": 120
+    },
+    "retencao_candidata": {
+      "acertos": 6,
+      "total": 7
+    }
+  },
+  "erros": [
+    {
+      "q": 1,
+      "date": "2026-11-30",
+      "disc": "por",
+      "topic": "Pronomes"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-30",
+      "disc": "por",
+      "topic": "Pronomes"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-30",
+      "disc": "por",
+      "topic": "Pronomes"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-30",
+      "disc": "por",
+      "topic": "OD/OI"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-30",
+      "disc": "por",
+      "topic": "Pronomes"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-30",
+      "disc": "por",
+      "topic": "Concordância"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-30",
+      "disc": "por",
+      "topic": "Mais-que-perfeito"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-30",
+      "disc": "por",
+      "topic": "Correlação"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-30",
+      "disc": "dpc",
+      "topic": "Cartas processuais"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-30",
+      "disc": "dpc",
+      "topic": "Cartas e prazo"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-30",
+      "disc": "dpc",
+      "topic": "Citação por oficial"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-29",
+      "disc": "por",
+      "topic": "Morfologia - Pronomes, Pontuação"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-29",
+      "disc": "por",
+      "topic": "Sintaxe, Concordância verbal, Concordância nominal"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-29",
+      "disc": "dpp",
+      "topic": "Procedimento Penal, Procedimento comum sumaríssimo - Lei nº 9.099 de 1995 - Lei dos Juizados Especiais Criminais - JECRIM"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-29",
+      "disc": "dpp",
+      "topic": "Das Citações e Intimações, Citação no Processo Penal, Procedimento Penal, Processo e procedimento"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-29",
+      "disc": "adm",
+      "topic": "Sobrestamento — art. 250, § 3º"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-29",
+      "disc": "inf",
+      "topic": "Editor de Textos - Microsoft Word e BrOffice.org Writer, Microsoft Word 2016 e 365"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-29",
+      "disc": "inf",
+      "topic": "Ferramentas de Reuniões e Comunicações On-line, Microsoft Teams"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-29",
+      "disc": "mat",
+      "topic": "Aritmética e Problemas, MMC e MDC"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-29",
+      "disc": "rl",
+      "topic": "Equivalência Lógica e Negação de Proposições, Fundamentos de Lógica"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-29",
+      "disc": "pp",
+      "topic": "JECRIM"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-29",
+      "disc": "inf",
+      "topic": "Teams"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-29",
+      "disc": "rl",
+      "topic": "Equivalência lógica"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-28",
+      "disc": "pen",
+      "topic": "Sigilo funcional e fraude processual"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-28",
+      "disc": "pen",
+      "topic": "Coação no curso do processo"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-28",
+      "disc": "pen",
+      "topic": "Desobediência a decisão judicial"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-28",
+      "disc": "const",
+      "topic": "readaptação"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-28",
+      "disc": "const",
+      "topic": "mandato eletivo"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-27",
+      "disc": "dpc",
+      "topic": "carta_ordem_precatoria"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-27",
+      "disc": "inf",
+      "topic": "onedrive"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-27",
+      "disc": "adm",
+      "topic": "representacao_demissao"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-27",
+      "disc": "adm",
+      "topic": "recursos"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-27",
+      "disc": "adm",
+      "topic": "sobrestamento_processo"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-27",
+      "disc": "adm",
+      "topic": "procuracao_excecao"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-27",
+      "disc": "adm",
+      "topic": "suspensao_limite"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-27",
+      "disc": "adm",
+      "topic": "posse_conceito"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-27",
+      "disc": "adm",
+      "topic": "posse_prorrogacao"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-27",
+      "disc": "adm",
+      "topic": "posse_ausencia"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-26",
+      "disc": "mat",
+      "topic": "mat-01"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-25",
+      "disc": "pen",
+      "topic": "pen-03"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-25",
+      "disc": "pen",
+      "topic": "pen-03"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-25",
+      "disc": "pen",
+      "topic": "pen-03"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-25",
+      "disc": "pen",
+      "topic": "pen-03"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-25",
+      "disc": "pen",
+      "topic": "pen-03"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-25",
+      "disc": "pen",
+      "topic": "pen-03"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-25",
+      "disc": "pen",
+      "topic": "pen-03"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-25",
+      "disc": "dpc",
+      "topic": "dpc-04"
+    },
+    {
+      "q": 1,
+      "date": "2026-11-25",
+      "disc": "dpc",
+      "topic": "dpc-03"
+    }
+  ]
+}
