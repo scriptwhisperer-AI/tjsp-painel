@@ -1,12 +1,20 @@
 {
   "indicadores": {
-    "sem_consulta": {
-      "acertos": 96,
-      "total": 120
+    "assistidas": {
+      "acertos": 281,
+      "total": 318
+    },
+    "oficiais_confirmadas": {
+      "acertos": 12,
+      "total": 15
     },
     "retencao_candidata": {
-      "acertos": 6,
-      "total": 7
+      "acertos": 7,
+      "total": 8
+    },
+    "sem_consulta": {
+      "acertos": 134,
+      "total": 163
     }
   },
   "erros": [
@@ -297,6 +305,216 @@
       "date": "2026-11-25",
       "disc": "dpc",
       "topic": "dpc-03"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-01",
+      "disc": "adm",
+      "topic": "interrupcao"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-01",
+      "disc": "adm",
+      "topic": "prescricao"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-04",
+      "disc": "adm",
+      "topic": "Prescrição"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-04",
+      "disc": "adm",
+      "topic": "Sobrestamento"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "const",
+      "topic": "Vereador incompatibilidade"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "const",
+      "topic": "Subteto municipal"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "const",
+      "topic": "Subtetos municipal e estadual"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-03",
+      "disc": "dpc",
+      "topic": "Intimação e citação eletrônicas (art. 231, V e IX)"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-03",
+      "disc": "dpc",
+      "topic": "Prazos e contagem"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-03",
+      "disc": "dpc",
+      "topic": "Prazos e contagem"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-02",
+      "disc": "info",
+      "topic": "TM005"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-02",
+      "disc": "info",
+      "topic": "Equipes e canais"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "leg",
+      "topic": "limite estrito de 60 minutos"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "leg",
+      "topic": "feriados e finais de semana"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-03",
+      "disc": "mat",
+      "topic": "E1_fracao_restante"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-03",
+      "disc": "mat",
+      "topic": "RP04"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-03",
+      "disc": "mat",
+      "topic": "RP09/RP10"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "pen",
+      "topic": "Sigilo funcional qualificado; FP30"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "pen",
+      "topic": "Retratação após sentença"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "pen",
+      "topic": "Retratação antes da sentença no processo original"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "pen",
+      "topic": "Fraude processual civil versus penal; aplicação em dobro"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-02",
+      "disc": "port",
+      "topic": "OD/OI"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-02",
+      "disc": "port",
+      "topic": "Verbos especiais e correlação"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-02",
+      "disc": "port",
+      "topic": "Mais-que-perfeito e correlação"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-01",
+      "disc": "info",
+      "topic": "TM005 moderação"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "dpc",
+      "topic": "CPC 231 II/IX: marco da citação eletrônica e juntada do mandado"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "dpp",
+      "topic": "CPP 395 III/581 I: rejeição por falta de justa causa e RESE (regra geral)"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "const",
+      "topic": "CF 37 XI/§12: subtetos estaduais (literalidade)"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-06",
+      "disc": "adm",
+      "topic": "LIA art.12 III"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-06",
+      "disc": "const",
+      "topic": "CF 37 XI Executivo e Município"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-06",
+      "disc": "dpc",
+      "topic": "CPC 231 V"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-06",
+      "disc": "const",
+      "topic": "CF 37 XI Judiciário e Município"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "port",
+      "topic": "Concordância verbal e nominal; haver/existir/fazer; é necessário/a"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "dpp",
+      "topic": "CPP 363: realização da citação versus juntada"
+    },
+    {
+      "q": 1,
+      "date": "2026-12-05",
+      "disc": "info",
+      "topic": "Word 2016: categorias SmartArt versus Gráfico"
     }
   ]
 }

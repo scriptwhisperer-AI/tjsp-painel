@@ -1,164 +1,11 @@
 {
   "sessions": [
     {
-      "date": "2026-11-02",
-      "disc": "dpc",
-      "q": 50,
-      "c": 36,
-      "minutes": 180,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-19",
-      "disc": "dpp",
-      "q": 20,
-      "c": 16,
-      "minutes": 60,
-      "durationQuality": "estimada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-13",
-      "disc": "dpc",
-      "q": 40,
-      "c": 38,
-      "minutes": 120,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-17",
-      "disc": "dpp",
-      "q": 66,
-      "c": 64,
-      "minutes": 135,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-23",
-      "disc": "dpc",
-      "q": 12,
-      "c": 10,
-      "minutes": 45,
-      "durationQuality": "estimada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-24",
-      "disc": "port",
-      "q": 3,
-      "c": 3,
-      "minutes": 75,
-      "durationQuality": "estimada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-23",
-      "disc": "info",
-      "q": 11,
-      "c": 9,
-      "minutes": 45,
-      "durationQuality": "estimada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-22",
-      "disc": "port",
-      "q": 52,
-      "c": 39,
-      "minutes": 90,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-23",
-      "disc": "port",
-      "q": 31,
-      "c": 27,
-      "minutes": 105,
-      "durationQuality": "estimada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-06",
-      "disc": "port",
-      "q": 21,
-      "c": 18,
-      "minutes": 127.2,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-19",
-      "disc": "info",
-      "q": 20,
-      "c": 20,
-      "minutes": 90,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-13",
-      "disc": "adm",
-      "q": 10,
-      "c": 9,
-      "minutes": 75,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-08",
-      "disc": "pen",
-      "q": 10,
-      "c": 6,
-      "minutes": 49.8,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
       "date": "2026-10-19",
-      "disc": "port",
-      "q": 30,
-      "c": 24,
-      "minutes": 60,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-05",
       "disc": "dpc",
-      "q": 39,
-      "c": 36,
-      "minutes": 214.8,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-14",
-      "disc": "dpp",
-      "q": 51,
-      "c": 46,
-      "minutes": 120,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-23",
-      "disc": "rl",
-      "q": 11,
-      "c": 10,
-      "minutes": 109.8,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-17",
-      "disc": "adm",
-      "q": 15,
-      "c": 15,
-      "minutes": 60,
+      "q": 10,
+      "c": 7,
+      "minutes": 90,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
@@ -172,38 +19,11 @@
       "type": "Resumo diário"
     },
     {
-      "date": "2026-10-29",
+      "date": "2026-10-19",
       "disc": "port",
-      "q": 20,
-      "c": 17,
-      "minutes": 30,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-29",
-      "disc": "const",
-      "q": 57,
-      "c": 47,
-      "minutes": 120,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-11",
-      "disc": "info",
-      "q": 18,
-      "c": 13,
-      "minutes": 90,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-28",
-      "disc": "port",
-      "q": 31,
-      "c": 22,
-      "minutes": 90,
+      "q": 30,
+      "c": 24,
+      "minutes": 60,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
@@ -217,38 +37,182 @@
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-20",
-      "disc": "adm",
-      "q": 10,
-      "c": 10,
-      "minutes": 60,
-      "durationQuality": "estimada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-25",
+      "date": "2026-10-20",
       "disc": "port",
-      "q": 10,
-      "c": 10,
-      "minutes": 75,
+      "q": 57,
+      "c": 40,
+      "minutes": 120,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-13",
-      "disc": "mat",
-      "q": 10,
-      "c": 10,
+      "date": "2026-10-21",
+      "disc": "dpc",
+      "q": 30,
+      "c": 29,
       "minutes": 90,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-10-21",
       "disc": "pen",
       "q": 40,
-      "c": 40,
+      "c": 36,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-21",
+      "disc": "port",
+      "q": 30,
+      "c": 24,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-22",
+      "disc": "const",
+      "q": 40,
+      "c": 32,
+      "minutes": 150,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-22",
+      "disc": "port",
+      "q": 52,
+      "c": 39,
       "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-23",
+      "disc": "const",
+      "q": 85,
+      "c": 62,
+      "minutes": 150,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-23",
+      "disc": "dpc",
+      "q": 44,
+      "c": 39,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-24",
+      "disc": "const",
+      "q": 40,
+      "c": 38,
+      "minutes": 105,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-24",
+      "disc": "dpc",
+      "q": 20,
+      "c": 11,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-24",
+      "disc": "pen",
+      "q": 20,
+      "c": 17,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-24",
+      "disc": "port",
+      "q": 20,
+      "c": 11,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-24",
+      "disc": "rl",
+      "q": 20,
+      "c": 18,
+      "minutes": 180,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-25",
+      "disc": "atu",
+      "q": 30,
+      "c": 26,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-25",
+      "disc": "ger",
+      "q": 57,
+      "c": 44,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-25",
+      "disc": "port",
+      "q": 10,
+      "c": 8,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-25",
+      "disc": "rl",
+      "q": 18,
+      "c": 15,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-26",
+      "disc": "const",
+      "q": 30,
+      "c": 24,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-26",
+      "disc": "dpp",
+      "q": 10,
+      "c": 6,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-26",
+      "disc": "pen",
+      "q": 9,
+      "c": 8,
+      "minutes": 60,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
@@ -271,51 +235,6 @@
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-18",
-      "disc": "leg",
-      "q": 15,
-      "c": 15,
-      "minutes": 60,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-24",
-      "disc": "leg",
-      "q": 24,
-      "c": 21,
-      "minutes": 75,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-10",
-      "disc": "const",
-      "q": 20,
-      "c": 18,
-      "minutes": 60,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-11",
-      "disc": "dpp",
-      "q": 8,
-      "c": 6,
-      "minutes": 15,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-09",
-      "disc": "dpc",
-      "q": 34,
-      "c": 31,
-      "minutes": 96,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
       "date": "2026-10-28",
       "disc": "pen",
       "q": 20,
@@ -325,20 +244,119 @@
       "type": "Resumo diário"
     },
     {
-      "date": "2026-10-22",
+      "date": "2026-10-28",
+      "disc": "port",
+      "q": 31,
+      "c": 22,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-28",
+      "disc": "rl",
+      "q": 16,
+      "c": 11,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-29",
       "disc": "const",
+      "q": 57,
+      "c": 47,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-29",
+      "disc": "port",
+      "q": 20,
+      "c": 17,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-30",
+      "disc": "dpc",
       "q": 40,
-      "c": 32,
+      "c": 28,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-30",
+      "disc": "dpp",
+      "q": 20,
+      "c": 16,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-31",
+      "disc": "info",
+      "q": 29,
+      "c": 23,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-10-31",
+      "disc": "port",
+      "q": 67,
+      "c": 56,
       "minutes": 150,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-21",
-      "disc": "leg",
-      "q": 7,
-      "c": 7,
-      "minutes": 75,
+      "date": "2026-11-01",
+      "disc": "atu",
+      "q": 10,
+      "c": 8,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-01",
+      "disc": "ger",
+      "q": 40,
+      "c": 29,
+      "minutes": 180,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-02",
+      "disc": "dpc",
+      "q": 50,
+      "c": 36,
+      "minutes": 180,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-02",
+      "disc": "port",
+      "q": 17,
+      "c": 12,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-03",
+      "disc": "dpp",
+      "q": 31,
+      "c": 27,
+      "minutes": 150,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
@@ -352,65 +370,119 @@
       "type": "Resumo diário"
     },
     {
-      "date": "2026-10-26",
-      "disc": "const",
-      "q": 30,
+      "date": "2026-11-04",
+      "disc": "pen",
+      "q": 40,
+      "c": 40,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-04",
+      "disc": "port",
+      "q": 28,
       "c": 24,
-      "minutes": 120,
+      "minutes": 105,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
     {
-      "date": "2026-10-24",
-      "disc": "rl",
-      "q": 20,
-      "c": 18,
-      "minutes": 180,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-21",
+      "date": "2026-11-05",
       "disc": "dpc",
-      "q": 30,
-      "c": 29,
+      "q": 39,
+      "c": 36,
+      "minutes": 214.8,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-06",
+      "disc": "dpp",
+      "q": 13,
+      "c": 13,
       "minutes": 90,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-16",
-      "disc": "port",
-      "q": 21,
-      "c": 15,
-      "minutes": 90,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-24",
+      "date": "2026-11-06",
       "disc": "info",
-      "q": 41,
-      "c": 33,
-      "minutes": 90,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-25",
-      "disc": "port",
-      "q": 10,
-      "c": 8,
+      "q": 5,
+      "c": 5,
       "minutes": 60,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
     {
-      "date": "2026-10-30",
+      "date": "2026-11-06",
+      "disc": "port",
+      "q": 21,
+      "c": 18,
+      "minutes": 127.2,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-07",
       "disc": "dpp",
-      "q": 20,
-      "c": 16,
-      "minutes": 90,
+      "q": 8,
+      "c": 8,
+      "minutes": 40.2,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-07",
+      "disc": "rl",
+      "q": 12,
+      "c": 10,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-08",
+      "disc": "ger",
+      "q": 50,
+      "c": 40,
+      "minutes": 180,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-08",
+      "disc": "pen",
+      "q": 10,
+      "c": 6,
+      "minutes": 49.8,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-09",
+      "disc": "dpc",
+      "q": 34,
+      "c": 31,
+      "minutes": 96,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-09",
+      "disc": "dpp",
+      "q": 16,
+      "c": 7,
+      "minutes": 45,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-09",
+      "disc": "port",
+      "q": 7,
+      "c": 6,
+      "minutes": 30,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
@@ -433,38 +505,146 @@
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-14",
-      "disc": "red",
-      "q": 0,
-      "c": 0,
-      "minutes": 30,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-06",
-      "disc": "info",
-      "q": 5,
-      "c": 5,
+      "date": "2026-11-10",
+      "disc": "const",
+      "q": 20,
+      "c": 18,
       "minutes": 60,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-07",
+      "date": "2026-11-10",
       "disc": "dpp",
-      "q": 8,
-      "c": 8,
-      "minutes": 40.2,
+      "q": 15,
+      "c": 14,
+      "minutes": 90,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-04",
+      "date": "2026-11-10",
+      "disc": "pen",
+      "q": 17,
+      "c": 11,
+      "minutes": 24,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-11",
+      "disc": "dpp",
+      "q": 8,
+      "c": 6,
+      "minutes": 15,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-11",
+      "disc": "info",
+      "q": 18,
+      "c": 13,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-11",
+      "disc": "leg",
+      "q": 20,
+      "c": 19,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-11",
       "disc": "port",
-      "q": 28,
-      "c": 24,
+      "q": 16,
+      "c": 13,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-12",
+      "disc": "dpc",
+      "q": 20,
+      "c": 20,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-12",
+      "disc": "dpp",
+      "q": 11,
+      "c": 10,
       "minutes": 105,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-13",
+      "disc": "adm",
+      "q": 10,
+      "c": 9,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-13",
+      "disc": "dpc",
+      "q": 40,
+      "c": 38,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-13",
+      "disc": "mat",
+      "q": 10,
+      "c": 10,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-13",
+      "disc": "port",
+      "q": 14,
+      "c": 14,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-13",
+      "disc": "rl",
+      "q": 10,
+      "c": 9,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-14",
+      "disc": "const",
+      "q": 20,
+      "c": 18,
+      "minutes": 150,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-14",
+      "disc": "dpp",
+      "q": 51,
+      "c": 46,
+      "minutes": 120,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
@@ -478,10 +658,100 @@
       "type": "Resumo diário"
     },
     {
+      "date": "2026-11-14",
+      "disc": "red",
+      "q": 0,
+      "c": 0,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-15",
+      "disc": "ger",
+      "q": 40,
+      "c": 36,
+      "minutes": 180,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-15",
+      "disc": "pen",
+      "q": 21,
+      "c": 20,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
       "date": "2026-11-16",
       "disc": "dpc",
       "q": 40,
       "c": 39,
+      "minutes": 120,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-16",
+      "disc": "pen",
+      "q": 24,
+      "c": 20,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-16",
+      "disc": "port",
+      "q": 21,
+      "c": 15,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-17",
+      "disc": "adm",
+      "q": 15,
+      "c": 15,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-17",
+      "disc": "const",
+      "q": 73,
+      "c": 68,
+      "minutes": 135,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-17",
+      "disc": "dpp",
+      "q": 66,
+      "c": 64,
+      "minutes": 135,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-18",
+      "disc": "leg",
+      "q": 15,
+      "c": 15,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-18",
+      "disc": "port",
+      "q": 35,
+      "c": 32,
       "minutes": 120,
       "durationQuality": "informada",
       "type": "Resumo diário"
@@ -496,183 +766,48 @@
       "type": "Resumo diário"
     },
     {
-      "date": "2026-10-21",
-      "disc": "port",
-      "q": 30,
-      "c": 24,
+      "date": "2026-11-19",
+      "disc": "dpp",
+      "q": 20,
+      "c": 16,
       "minutes": 60,
-      "durationQuality": "informada",
+      "durationQuality": "estimada",
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-01",
-      "disc": "atu",
-      "q": 10,
-      "c": 8,
-      "minutes": 30,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-18",
-      "disc": "port",
-      "q": 35,
-      "c": 32,
-      "minutes": 120,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-23",
-      "disc": "dpc",
+      "date": "2026-11-19",
+      "disc": "info",
       "q": 20,
       "c": 20,
-      "minutes": 60,
+      "minutes": 90,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-25",
-      "disc": "dpc",
+      "date": "2026-11-20",
+      "disc": "adm",
       "q": 10,
-      "c": 8,
-      "minutes": 75,
-      "durationQuality": "informada",
+      "c": 10,
+      "minutes": 60,
+      "durationQuality": "estimada",
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-15",
-      "disc": "ger",
-      "q": 40,
-      "c": 36,
-      "minutes": 180,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-03",
-      "disc": "dpp",
-      "q": 31,
-      "c": 27,
-      "minutes": 150,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-22",
-      "disc": "port",
-      "q": 6,
-      "c": 6,
+      "date": "2026-11-20",
+      "disc": "mat",
+      "q": 5,
+      "c": 3,
       "minutes": 45,
       "durationQuality": "estimada",
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-14",
-      "disc": "const",
-      "q": 20,
-      "c": 18,
-      "minutes": 150,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-17",
-      "disc": "const",
-      "q": 73,
-      "c": 68,
-      "minutes": 135,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-31",
+      "date": "2026-11-20",
       "disc": "port",
-      "q": 67,
-      "c": 56,
-      "minutes": 150,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-08",
-      "disc": "ger",
-      "q": 50,
-      "c": 40,
-      "minutes": 180,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-13",
-      "disc": "port",
-      "q": 14,
-      "c": 14,
-      "minutes": 90,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-06",
-      "disc": "dpp",
-      "q": 13,
-      "c": 13,
-      "minutes": 90,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-11",
-      "disc": "port",
-      "q": 16,
-      "c": 13,
-      "minutes": 90,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-23",
-      "disc": "const",
-      "q": 85,
-      "c": 62,
-      "minutes": 150,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-10",
-      "disc": "pen",
-      "q": 17,
-      "c": 11,
-      "minutes": 24,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-24",
-      "disc": "const",
-      "q": 40,
-      "c": 38,
-      "minutes": 105,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-24",
-      "disc": "dpp",
-      "q": 7,
-      "c": 7,
-      "minutes": 30,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-13",
-      "disc": "rl",
       "q": 10,
       "c": 9,
-      "minutes": 75,
-      "durationQuality": "informada",
+      "minutes": 90,
+      "durationQuality": "estimada",
       "type": "Resumo diário"
     },
     {
@@ -685,20 +820,137 @@
       "type": "Resumo diário"
     },
     {
-      "date": "2026-10-26",
-      "disc": "dpp",
-      "q": 10,
-      "c": 6,
-      "minutes": 120,
+      "date": "2026-11-21",
+      "disc": "leg",
+      "q": 7,
+      "c": 7,
+      "minutes": 75,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
     {
-      "date": "2026-10-23",
+      "date": "2026-11-21",
+      "disc": "rl",
+      "q": 8,
+      "c": 6,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-22",
+      "disc": "ger",
+      "q": 0,
+      "c": 0,
+      "minutes": 90,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-22",
+      "disc": "port",
+      "q": 6,
+      "c": 6,
+      "minutes": 45,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-23",
       "disc": "dpc",
-      "q": 44,
-      "c": 39,
-      "minutes": 120,
+      "q": 32,
+      "c": 30,
+      "minutes": 105,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-23",
+      "disc": "info",
+      "q": 11,
+      "c": 9,
+      "minutes": 45,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-23",
+      "disc": "leg",
+      "q": 5,
+      "c": 4,
+      "minutes": 19.8,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-23",
+      "disc": "port",
+      "q": 41,
+      "c": 37,
+      "minutes": 124.8,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-23",
+      "disc": "rl",
+      "q": 11,
+      "c": 10,
+      "minutes": 109.8,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-24",
+      "disc": "dpc",
+      "q": 11,
+      "c": 8,
+      "minutes": 45,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-24",
+      "disc": "dpp",
+      "q": 7,
+      "c": 7,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-24",
+      "disc": "info",
+      "q": 41,
+      "c": 33,
+      "minutes": 90,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-24",
+      "disc": "leg",
+      "q": 24,
+      "c": 21,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-24",
+      "disc": "port",
+      "q": 3,
+      "c": 3,
+      "minutes": 75,
+      "durationQuality": "estimada",
+      "type": "Resumo diário"
+    },
+    {
+      "date": "2026-11-25",
+      "disc": "dpc",
+      "q": 10,
+      "c": 8,
+      "minutes": 75,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
@@ -712,218 +964,11 @@
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-24",
-      "disc": "dpc",
-      "q": 11,
-      "c": 8,
-      "minutes": 45,
-      "durationQuality": "estimada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-22",
-      "disc": "ger",
-      "q": 0,
-      "c": 0,
-      "minutes": 90,
-      "durationQuality": "estimada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-21",
-      "disc": "pen",
-      "q": 40,
-      "c": 36,
-      "minutes": 60,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-12",
-      "disc": "dpp",
-      "q": 11,
-      "c": 10,
-      "minutes": 105,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-20",
-      "disc": "mat",
-      "q": 5,
-      "c": 3,
-      "minutes": 45,
-      "durationQuality": "estimada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-24",
-      "disc": "port",
-      "q": 20,
-      "c": 11,
-      "minutes": 30,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-31",
-      "disc": "info",
-      "q": 29,
-      "c": 23,
-      "minutes": 120,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-25",
-      "disc": "atu",
-      "q": 30,
-      "c": 26,
-      "minutes": 60,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-12",
-      "disc": "dpc",
-      "q": 20,
-      "c": 20,
-      "minutes": 90,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-10",
-      "disc": "dpp",
-      "q": 15,
-      "c": 14,
-      "minutes": 90,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-01",
-      "disc": "ger",
-      "q": 40,
-      "c": 29,
-      "minutes": 180,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-07",
-      "disc": "rl",
-      "q": 12,
-      "c": 10,
-      "minutes": 75,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-23",
+      "date": "2026-11-25",
       "disc": "port",
       "q": 10,
       "c": 10,
-      "minutes": 19.8,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-16",
-      "disc": "pen",
-      "q": 24,
-      "c": 20,
-      "minutes": 30,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-11",
-      "disc": "leg",
-      "q": 20,
-      "c": 19,
-      "minutes": 60,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-26",
-      "disc": "pen",
-      "q": 9,
-      "c": 8,
-      "minutes": 60,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-25",
-      "disc": "ger",
-      "q": 57,
-      "c": 44,
-      "minutes": 60,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-20",
-      "disc": "port",
-      "q": 57,
-      "c": 40,
-      "minutes": 120,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-30",
-      "disc": "dpc",
-      "q": 40,
-      "c": 28,
-      "minutes": 60,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-09",
-      "disc": "port",
-      "q": 7,
-      "c": 6,
-      "minutes": 30,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-24",
-      "disc": "dpc",
-      "q": 20,
-      "c": 11,
-      "minutes": 30,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-24",
-      "disc": "pen",
-      "q": 20,
-      "c": 17,
-      "minutes": 30,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-23",
-      "disc": "leg",
-      "q": 5,
-      "c": 4,
-      "minutes": 19.8,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-28",
-      "disc": "rl",
-      "q": 16,
-      "c": 11,
-      "minutes": 60,
+      "minutes": 75,
       "durationQuality": "informada",
       "type": "Resumo diário"
     },
@@ -937,76 +982,31 @@
       "type": "Resumo diário"
     },
     {
-      "date": "2026-11-09",
-      "disc": "dpp",
-      "q": 16,
-      "c": 7,
-      "minutes": 45,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-02",
-      "disc": "port",
-      "q": 17,
+      "date": "2026-11-27",
+      "disc": "adm",
+      "q": 15,
       "c": 12,
       "minutes": 60,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-21",
-      "disc": "rl",
-      "q": 8,
-      "c": 6,
-      "minutes": 75,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-20",
-      "disc": "port",
-      "q": 10,
-      "c": 9,
-      "minutes": 90,
       "durationQuality": "estimada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-15",
-      "disc": "pen",
-      "q": 21,
-      "c": 20,
-      "minutes": 30,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-19",
-      "disc": "dpc",
-      "q": 10,
-      "c": 7,
-      "minutes": 90,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-10-25",
-      "disc": "rl",
-      "q": 18,
-      "c": 15,
-      "minutes": 120,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
+      "type": "Estudo"
     },
     {
       "date": "2026-11-27",
       "disc": "adm",
-      "q": 41,
-      "c": 33,
-      "minutes": 135,
+      "q": 17,
+      "c": 15,
+      "minutes": 60,
       "durationQuality": "estimada",
-      "type": "Resumo diário"
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-11-27",
+      "disc": "adm",
+      "q": 9,
+      "c": 6,
+      "minutes": 15,
+      "durationQuality": "estimada",
+      "type": "Estudo"
     },
     {
       "date": "2026-11-27",
@@ -1015,34 +1015,7 @@
       "c": 6,
       "minutes": 15,
       "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-28",
-      "disc": "const",
-      "q": 20,
-      "c": 18,
-      "minutes": 60,
-      "durationQuality": "estimada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-30",
-      "disc": "dpc",
-      "q": 15,
-      "c": 12,
-      "minutes": 75,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-28",
-      "disc": "leg",
-      "q": 10,
-      "c": 10,
-      "minutes": 30,
-      "durationQuality": "estimada",
-      "type": "Resumo diário"
+      "type": "Estudo"
     },
     {
       "date": "2026-11-27",
@@ -1051,7 +1024,25 @@
       "c": 7,
       "minutes": 30,
       "durationQuality": "estimada",
-      "type": "Resumo diário"
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-11-28",
+      "disc": "const",
+      "q": 20,
+      "c": 18,
+      "minutes": 60,
+      "durationQuality": "estimada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-11-28",
+      "disc": "leg",
+      "q": 10,
+      "c": 10,
+      "minutes": 30,
+      "durationQuality": "estimada",
+      "type": "Estudo"
     },
     {
       "date": "2026-11-28",
@@ -1060,16 +1051,7 @@
       "c": 12,
       "minutes": 45,
       "durationQuality": "estimada",
-      "type": "Resumo diário"
-    },
-    {
-      "date": "2026-11-30",
-      "disc": "por",
-      "q": 17,
-      "c": 9,
-      "minutes": 105,
-      "durationQuality": "informada",
-      "type": "Resumo diário"
+      "type": "Estudo"
     },
     {
       "date": "2026-11-28",
@@ -1078,16 +1060,25 @@
       "c": 0,
       "minutes": 90,
       "durationQuality": "informada",
-      "type": "Resumo diário"
+      "type": "Estudo"
     },
     {
       "date": "2026-11-29",
       "disc": "rev",
-      "q": 27,
-      "c": 24,
-      "minutes": 90,
+      "q": 15,
+      "c": 15,
+      "minutes": 45,
       "durationQuality": "informada",
-      "type": "Resumo diário"
+      "type": "Revisão"
+    },
+    {
+      "date": "2026-11-29",
+      "disc": "rev",
+      "q": 12,
+      "c": 9,
+      "minutes": 45,
+      "durationQuality": "informada",
+      "type": "Revisão"
     },
     {
       "date": "2026-11-29",
@@ -1096,7 +1087,250 @@
       "c": 61,
       "minutes": 210,
       "durationQuality": "informada",
-      "type": "Resumo diário"
+      "type": "Simulado"
+    },
+    {
+      "date": "2026-11-30",
+      "disc": "const",
+      "q": 4,
+      "c": 4,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Revisão"
+    },
+    {
+      "date": "2026-11-30",
+      "disc": "dpc",
+      "q": 5,
+      "c": 3,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-11-30",
+      "disc": "dpc",
+      "q": 10,
+      "c": 9,
+      "minutes": 45,
+      "durationQuality": "informada",
+      "type": "Revisão"
+    },
+    {
+      "date": "2026-11-30",
+      "disc": "port",
+      "q": 5,
+      "c": 1,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-11-30",
+      "disc": "port",
+      "q": 12,
+      "c": 8,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Revisão"
+    },
+    {
+      "date": "2026-11-30",
+      "disc": "rev",
+      "q": 8,
+      "c": 5,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Revisão"
+    },
+    {
+      "date": "2026-11-30",
+      "disc": "rl",
+      "q": 8,
+      "c": 7,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-01",
+      "disc": "adm",
+      "q": 12,
+      "c": 11,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-01",
+      "disc": "const",
+      "q": 2,
+      "c": 2,
+      "minutes": 15,
+      "durationQuality": "informada",
+      "type": "Revisão"
+    },
+    {
+      "date": "2026-12-01",
+      "disc": "dpp",
+      "q": 26,
+      "c": 23,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-01",
+      "disc": "rev",
+      "q": 11,
+      "c": 10,
+      "minutes": 45,
+      "durationQuality": "informada",
+      "type": "Revisão"
+    },
+    {
+      "date": "2026-12-02",
+      "disc": "info",
+      "q": 14,
+      "c": 12,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-02",
+      "disc": "leg",
+      "q": 8,
+      "c": 8,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-02",
+      "disc": "port",
+      "q": 5,
+      "c": 2,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-03",
+      "disc": "dpc",
+      "q": 26,
+      "c": 23,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-03",
+      "disc": "dpc",
+      "q": 5,
+      "c": 5,
+      "minutes": 30,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-03",
+      "disc": "dpp",
+      "q": 46,
+      "c": 38,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-03",
+      "disc": "mat",
+      "q": 15,
+      "c": 12,
+      "minutes": 75,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-04",
+      "disc": "adm",
+      "q": 40,
+      "c": 34,
+      "minutes": 61,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-04",
+      "disc": "adm",
+      "q": 17,
+      "c": 13,
+      "minutes": 59.983333333333334,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-04",
+      "disc": "info",
+      "q": 36,
+      "c": 35,
+      "minutes": 57.36666666666667,
+      "durationQuality": "informada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-05",
+      "disc": "const",
+      "q": 29,
+      "c": 26,
+      "minutes": 42.55,
+      "durationQuality": "estimada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-05",
+      "disc": "leg",
+      "q": 18,
+      "c": 16,
+      "minutes": 27.583333333333332,
+      "durationQuality": "estimada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-05",
+      "disc": "pen",
+      "q": 28,
+      "c": 24,
+      "minutes": 58.81666666666667,
+      "durationQuality": "estimada",
+      "type": "Estudo"
+    },
+    {
+      "date": "2026-12-05",
+      "disc": "rev",
+      "q": 23,
+      "c": 20,
+      "minutes": 34.36666666666667,
+      "durationQuality": "estimada",
+      "type": "Revisão"
+    },
+    {
+      "date": "2026-12-05",
+      "disc": "rev",
+      "q": 12,
+      "c": 9,
+      "minutes": 31.633333333333333,
+      "durationQuality": "estimada",
+      "type": "Revisão"
+    },
+    {
+      "date": "2026-12-06",
+      "disc": "rev",
+      "q": 24,
+      "c": 20,
+      "minutes": 60,
+      "durationQuality": "informada",
+      "type": "Revisão"
     }
   ],
   "modules": [

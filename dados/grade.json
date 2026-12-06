@@ -71,25 +71,23 @@
     "5": [
       {
         "disc": "adm",
-        "minutos": 60
-      },
-      {
-        "disc": "mat",
-        "minutos": 30
-      },
-      {
-        "disc": "rl",
-        "minutos": 30
-      },
-      {
-        "disc": "atu",
-        "minutos": 30,
-        "foco": "Atualidades/PCD"
+        "minutos": 60,
+        "foco": "Administrativo fixo"
       },
       {
         "disc": "ger",
         "minutos": 60,
-        "foco": "Reserva"
+        "foco": "Bloco flexível"
+      },
+      {
+        "disc": "ger",
+        "minutos": 60,
+        "foco": "Bloco adaptativo"
+      },
+      {
+        "disc": "rev",
+        "minutos": 30,
+        "foco": "Revisão"
       }
     ],
     "6": [
@@ -113,5 +111,5 @@
   },
   "fuso": "America/Sao_Paulo",
   "horas_semanais": 25,
-  "versao": "2026-11-23"
+  "versao": "2026-12-04"
 }

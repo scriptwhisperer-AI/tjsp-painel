@@ -1,10 +1,14 @@
 {
   "total": {
-    "questoes": 2870,
-    "acertos": 2402,
-    "sessoes": 177,
-    "minutos": 10286.4,
-    "minutos_estimados": 1185
+    "acertos": 2761,
+    "aproveitamento": 83.9976,
+    "duracoes_desconhecidas": 0,
+    "duracoes_estimadas": 13,
+    "erros": 526,
+    "minutos": 11424.7,
+    "minutos_estimados": 565.5833333333334,
+    "questoes": 3287,
+    "sessoes": 200
   },
-  "data_ultima_sessao": "2026-11-30"
+  "data_ultima_sessao": "2026-12-06"
 }
